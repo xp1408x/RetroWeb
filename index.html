@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retro Streamers Hub</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for retro style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <style>
+      /* Custom Tailwind Configuration */
+      @layer base {
+        :root {
+          --color-primary: 255 100 255; /* fuchsia-500 */
+          --color-secondary: 250 204 21; /* yellow-400 */
+          --color-accent: 96 165 250; /* blue-400 */
+          --color-background: 23 23 23; /* neutral-900 */
+          --color-text: 255 255 255; /* white */
+        }
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: 'rgb(var(--color-primary) / <alpha-value>)',
+              secondary: 'rgb(var(--color-secondary) / <alpha-value>)',
+              accent: 'rgb(var(--color-accent) / <alpha-value>)',
+              background: 'rgb(var(--color-background) / <alpha-value>)',
+              text: 'rgb(var(--color-text) / <alpha-value>)',
+            },
+            fontFamily: {
+              'pixel': ['"Press Start 2P"', 'cursive'],
+              'mono-retro': ['VT323', 'monospace'],
+            },
+            keyframes: {
+              'typewriter': {
+                '0%': { width: '0' },
+                '100%': { width: '100%' }
+              },
+              'blink-caret': {
+                '0%, 100%': { 'border-color': 'transparent' },
+                '50%': { 'border-color': 'text' }
+              },
+            },
+            animation: {
+              'typewriter': 'typewriter 4s steps(44) 1s forwards, blink-caret .75s step-end infinite',
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-background text-text font-mono-retro">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

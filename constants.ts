@@ -1,0 +1,137 @@
+import { Streamer, ScheduleEntry, Poll } from './types';
+
+export const STREAMERS: Streamer[] = [
+  {
+    id: '1',
+    name: 'PixelPioneer',
+    twitchUrl: 'https://twitch.tv/pixelpioneer',
+    youtubeUrl: 'https://youtube.com/pixelpioneer',
+    twitterUrl: 'https://twitter.com/pixelpioneer',
+    avatar: 'https://picsum.photos/80/80?random=1',
+    bio: 'Dedicated to unearthing the forgotten gems of the 8-bit era. Expect deep dives and challenging playthroughs.',
+  },
+  {
+    id: '2',
+    name: 'ZetaGamer',
+    twitchUrl: 'https://twitch.tv/retrorabbit',
+    youtubeUrl: 'https://youtube.com/retrorabbit',
+    twitterUrl: 'https://twitter.com/retrorabbit',
+    avatar: 'https://picsum.photos/80/80?random=2',
+    bio: 'Speedrunning classics from the SNES and Sega Genesis. If it\'s old and fast, I\'m playing it!',
+  },
+  {
+    id: '3',
+    name: 'ArcadeAce',
+    twitchUrl: 'https://twitch.tv/arcadeace',
+    youtubeUrl: 'https://youtube.com/arcadeace',
+    twitterUrl: 'https://twitter.com/arcadeace',
+    avatar: 'https://picsum.photos/80/80?random=3',
+    bio: 'Master of arcade cabinets and coin-op challenges. Reliving the golden age, one credit at a time.',
+  },
+  {
+    id: '4',
+    name: 'ConsoleQueen',
+    twitchUrl: 'https://twitch.tv/consolequeen',
+    youtubeUrl: 'https://youtube.com/consolequeen',
+    twitterUrl: 'https://twitter.com/consolequeen',
+    avatar: 'https://picsum.photos/80/80?random=4',
+    bio: 'Exploring iconic RPGs and adventure games on every classic console imaginable. Story first!',
+  },
+];
+
+export const SCHEDULE: ScheduleEntry[] = [
+  {
+    id: 'sch1',
+    streamerId: '1',
+    game: 'The Legend of Zelda: A Link to the Past',
+    platform: 'SNES',
+    date: '2024-07-20',
+    time: '19:00',
+    title: 'Hyrule\'s Call: A Link to the Past Adventure!',
+    description: 'Join PixelPioneer as we revisit the timeless classic that defined action-adventure gaming!',
+    image: 'https://picsum.photos/400/225?random=5',
+  },
+  {
+    id: 'sch2',
+    streamerId: '2',
+    game: 'Sonic the Hedgehog 2',
+    platform: 'Sega Genesis',
+    date: '2024-07-21',
+    time: '20:30',
+    title: 'Gotta Go Fast! Sonic 2 Speedrun attempts!',
+    description: 'RetroRabbit takes on the Chemical Plant Zone and beyond in a quest for rings and speed!',
+    image: 'https://picsum.photos/400/225?random=6',
+  },
+  {
+    id: 'sch3',
+    streamerId: '3',
+    game: 'Donkey Kong',
+    platform: 'Arcade',
+    date: '2024-07-22',
+    time: '18:00',
+    title: 'Barrel Rolling with ArcadeAce!',
+    description: 'Can ArcadeAce rescue Pauline from the mighty ape? Find out in this classic arcade challenge!',
+    image: 'https://picsum.photos/400/225?random=7',
+  },
+  {
+    id: 'sch4',
+    streamerId: '4',
+    game: 'Chrono Trigger',
+    platform: 'SNES',
+    date: '2024-07-23',
+    time: '21:00',
+    title: 'Time Traveling with ConsoleQueen: Chrono Trigger!',
+    description: 'Embark on an epic journey through time with ConsoleQueen as she explores the beloved RPG.',
+    image: 'https://picsum.photos/400/225?random=8',
+  },
+  {
+    id: 'sch5',
+    streamerId: '1',
+    game: 'Super Metroid',
+    platform: 'SNES',
+    date: '2024-07-24',
+    time: '19:30',
+    title: 'Samus\'s Return: Super Metroid Exploration!',
+    description: 'PixelPioneer delves into the atmospheric world of Zebes, seeking out upgrades and battling space pirates.',
+    image: 'https://picsum.photos/400/225?random=9',
+  },
+];
+
+export const POLLS: Poll[] = [
+  {
+    id: 'poll1',
+    question: 'What is your favorite retro console?',
+    options: [
+      { id: 'opt1', text: 'Super Nintendo (SNES)', votes: 120 },
+      { id: 'opt2', text: 'Sega Genesis', votes: 90 },
+      { id: 'opt3', text: 'Nintendo 64', votes: 75 },
+      { id: 'opt4', text: 'PlayStation (PS1)', votes: 110 },
+    ],
+    isActive: true,
+    totalVotes: 395,
+  },
+  {
+    id: 'poll2',
+    question: 'Which iconic retro boss gave you the most trouble?',
+    options: [
+      { id: 'opt5', text: 'Sephiroth (FFVII)', votes: 85 },
+      { id: 'opt6', text: 'Mike Tyson (Punch-Out!!)', votes: 150 },
+      { id: 'opt7', text: 'Bowser (Super Mario World)', votes: 60 },
+      { id: 'opt8', text: 'Ganon (Ocarina of Time)', votes: 100 },
+    ],
+    isActive: true,
+    totalVotes: 395,
+  },
+  {
+    id: 'poll3',
+    question: 'What retro game soundtrack is your all-time favorite?',
+    options: [
+      { id: 'opt9', text: 'Chrono Trigger', votes: 130 },
+      { id: 'opt10', text: 'Mega Man 2', votes: 110 },
+      { id: 'opt11', text: 'The Legend of Zelda: Ocarina of Time', votes: 120 },
+      { id: 'opt12', text: 'Streets of Rage 2', votes: 80 },
+    ],
+    isActive: false, // Example of an inactive poll
+    totalVotes: 440,
+  },
+];
