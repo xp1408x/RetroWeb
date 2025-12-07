@@ -18,7 +18,7 @@ const StreamerCard: React.FC<StreamerCardProps> = ({ streamer }) => {
       <div className="flex gap-3">
         <a href={streamer.twitchUrl} target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:text-purple-600 transform hover:scale-125 transition-transform duration-200">
           <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M11.571 6.023h4.948v1.897h-4.948zM11.571 9.771h4.948v1.897h-4.948zM16.92 0L9.006 4.398v1.27h-2.126V24h5.275v-4.102h3.292L22.25 12.083V0H16.92zM15.448 16.983H12.6v2.417h-1.897v-2.417H8.538V6.023h1.897V4.398L16.92 0h1.897v12.083l-3.37 4.9z"/>
+            <path d="M.5 0L0 4.5V19.5H5V24L9.5 19.5H14.5L20 14V0H.5ZM18 12.5L14.5 16H8L5 19V16H2V2H18V12.5ZM15 7V10H13V7H15ZM10 7V10H8V7H10Z"/>
           </svg>
         </a>
         {streamer.youtubeUrl && (
